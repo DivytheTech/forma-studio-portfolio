@@ -1,0 +1,54 @@
+{
+  "license": {
+    "name": "Unsplash License",
+    "url": "https://unsplash.com/license",
+    "summary": "Free to use for commercial and non-commercial purposes without permission. Photos may not be sold unmodified or compiled into a competing image service."
+  },
+  "photos": [
+    { "key": "bamboo-entrance", "image": "1721222203314-dfe0faf36b20", "page": "L1p1jzSFs3Y", "author": "Sanju Pandita", "username": "spxclicks", "alt": "Entrance court with a shallow reflecting pool, potted palms and full-height steel-framed doors opening to the dining hall" },
+    { "key": "bamboo-facade", "image": "1721222202279-4880bf9ee9e5", "page": "cTuwMgIW3Cc", "author": "Sanju Pandita", "username": "spxclicks", "alt": "White rendered entrance elevation with timber-lined reveals and glazed doors flanked by palms in stone planters" },
+    { "key": "bamboo-pool", "image": "1721222206346-5ec5d31bb58e", "page": "b_jEYbJirTo", "author": "Sanju Pandita", "username": "spxclicks", "alt": "Long stone-lined pool running beside the timber-clad house towards a wall of bamboo and palms" },
+    { "key": "bamboo-gable", "image": "1721989517249-31dcc2295417", "page": "0LKYWJ12ugI", "author": "Sanju Pandita", "username": "spxclicks", "alt": "Pointed gable window framing a dense bamboo grove, with woven pendant lamps hanging from the ridge" },
+    { "key": "bamboo-table", "image": "1721222204755-669d8056cdb4", "page": "MVOHAGI1APA", "author": "Sanju Pandita", "username": "spxclicks", "alt": "Long timber dining table and rattan chairs beneath woven pendants, with the glazed gable and bamboo beyond" },
+    { "key": "bamboo-kitchen", "image": "1721989516956-a9b06801038f", "page": "HtolmWUCFN8", "author": "Sanju Pandita", "username": "spxclicks", "alt": "Warm timber kitchen beyond a long dining table, lit by a row of woven pendants" },
+    { "key": "bamboo-lounge", "image": "1721989521028-89015ba9f65e", "page": "_ypW_J_opmc", "author": "Sanju Pandita", "username": "spxclicks", "alt": "Sunken garden lounge with built-in cushioned benches and a log table, screened by tall banana plants under a timber pergola" },
+    { "key": "bamboo-alcove", "image": "1721989516639-e051c83c2bd9", "page": "5BIcH2kzlEU", "author": "Sanju Pandita", "username": "spxclicks", "alt": "Breakfast alcove with a cross-legged timber table, rattan chairs and a carved disc on a white wall" },
+
+    { "key": "kade-living", "image": "1750764611091-93ac9e7d4c92", "page": "G52knRZZO6I", "author": "Alexey Aladashvili", "username": "alexeyaladashvili61", "alt": "Living room with floor-to-ceiling windows, ivory lounge chairs and a lacquered orange coffee table" },
+    { "key": "kade-open-plan", "image": "1750764515068-80d222d974bb", "page": "5aJpyxXaCyA", "author": "Alexey Aladashvili", "username": "alexeyaladashvili61", "alt": "Open-plan apartment where the living area flows into a grey kitchen island and a glazed bedroom" },
+    { "key": "kade-kitchen", "image": "1750764484555-58d055fdd2c7", "page": "Fgo8WHmi5T0", "author": "Alexey Aladashvili", "username": "alexeyaladashvili61", "alt": "Monolithic grey kitchen island with two turned orange stools and cobalt vases" },
+    { "key": "kade-bedroom-glass", "image": "1750764673942-11e683ec65b0", "page": "hIkG3rwaaQE", "author": "Alexey Aladashvili", "username": "alexeyaladashvili61", "alt": "Bedroom seen through a full-height glass partition with a slender aluminium frame" },
+    { "key": "kade-washroom", "image": "1750764788063-24d3f59f6d85", "page": "w0Rwrlr48lY", "author": "Alexey Aladashvili", "username": "alexeyaladashvili61", "alt": "Narrow washroom between white doors, with an orange timber vanity below a grey mirrored cabinet" },
+    { "key": "kade-desk", "image": "1750764766618-0c47bb1802f1", "page": "bx32PsiTym8", "author": "Alexey Aladashvili", "username": "alexeyaladashvili61", "alt": "Wall-hung orange desk and chrome lamp set into a deep window reveal" },
+    { "key": "kade-table", "image": "1750764634377-583a271553a1", "page": "gq1y5sBvNeE", "author": "Alexey Aladashvili", "username": "alexeyaladashvili61", "alt": "Detail of a scalloped orange lacquer table and books in front of a soft modular sofa" },
+    { "key": "kade-shower", "image": "1750764805441-24f7c5e4623e", "page": "gBNhui09lO8", "author": "Alexey Aladashvili", "username": "alexeyaladashvili61", "alt": "Narrow shower room lined with a fine grid of white tiles beneath a ceiling rain head" },
+
+    { "key": "terrace-atrium", "image": "1786895108847-3baa44265f8b", "page": "0fLztTYYnY0", "author": "Kyle Yen", "username": "yenkyle", "alt": "Atrium of angled white planes and timber balustrades under a long skylight" },
+    { "key": "terrace-stairs", "image": "1786895103253-e7e1939081a6", "page": "rkzcwsfCwVI", "author": "Kyle Yen", "username": "yenkyle", "alt": "Stacked timber stairs cutting diagonally across a warm, softly lit wall" },
+    { "key": "terrace-walkway", "image": "1786895108860-927d42ebba9e", "page": "vyjAN9rHt4M", "author": "Kyle Yen", "username": "yenkyle", "alt": "Timber reading terrace with a glass balustrade, seen from the level above" },
+    { "key": "terrace-gallery", "image": "1786895103279-4a9291b6cd86", "page": "TNPFcRKCBqc", "author": "Kyle Yen", "username": "yenkyle", "alt": "Timber balustrade of an upper gallery looking down into a softly lit lower floor" },
+    { "key": "terrace-skylight", "image": "1786895107861-883ce26daced", "page": "vhYvL0Cvykg", "author": "Kyle Yen", "username": "yenkyle", "alt": "Geometric white walls rising to a gridded skylight" },
+
+    { "key": "hall-main", "image": "1774021802726-6be306836635", "page": "eDzZZ7bUlz8", "author": "Julia Taubitz", "username": "justmejuliee", "alt": "Long exhibition hall with a polished concrete floor, white walls and a continuous rooflight" },
+    { "key": "hall-gallery", "image": "1774021798954-21e366cd09db", "page": "_KHZjL-92UM", "author": "Julia Taubitz", "username": "justmejuliee", "alt": "Empty gallery room with a raw concrete gallery parapet above white hanging walls" },
+    { "key": "hall-parapet", "image": "1774021796906-920279c1687e", "page": "ZCDWq4ffnng", "author": "Julia Taubitz", "username": "justmejuliee", "alt": "Board-marked concrete parapet running above a long white hanging wall" },
+    { "key": "hall-corner", "image": "1774021794758-f3fd2e866620", "page": "CuNeqz1rgWk", "author": "Julia Taubitz", "username": "justmejuliee", "alt": "Corner of the upper gallery where the concrete balcony turns above the hall" },
+    { "key": "hall-skylight", "image": "1774021800765-e217bfd8b3c5", "page": "A-uqAGlvbj4", "author": "Julia Taubitz", "username": "justmejuliee", "alt": "Tall gallery volume lit by a sawtooth rooflight" },
+    { "key": "hall-stair", "image": "1774021799573-f3632785583a", "page": "o-IFNakdeIc", "author": "Julia Taubitz", "username": "justmejuliee", "alt": "Folded concrete stair with a steel cable balustrade rising through white space" },
+    { "key": "hall-detail", "image": "1774021803683-def3ed70d869", "page": "oJjsgY89Vyo", "author": "Julia Taubitz", "username": "justmejuliee", "alt": "Interlocking concrete balustrades and a timber handrail at the stair landing" },
+    { "key": "hall-floor", "image": "1774021794777-4ada1deaf41f", "page": "uXleDDJNx_I", "author": "Julia Taubitz", "username": "justmejuliee", "alt": "Rows of linear lights reflected in a polished floor stretching to the far wall" },
+
+    { "key": "hollow-field", "image": "1730170788236-5b872dcea71d", "page": "GPsoLgDYnzI", "author": "Declan Sun", "username": "declansun", "alt": "Two low stone-clad pavilions with swaying concrete roofs set into a meadow of tall grasses" },
+    { "key": "hollow-screen", "image": "1730170787342-28825e03d9ae", "page": "Btsv20OCHB8", "author": "Declan Sun", "username": "declansun", "alt": "Black and white view of a long wall perforated with a pattern of horizontal and vertical openings" },
+    { "key": "hollow-curve", "image": "1730170787479-ca21524efb7c", "page": "ijIZSAqC4Q8", "author": "Declan Sun", "username": "declansun", "alt": "Slate-clad pavilion with a curving concrete roof edge and a single rust-coloured door" },
+    { "key": "hollow-passage", "image": "1730170787482-2c9e1f4b360a", "page": "6TOjFoZQs_E", "author": "Declan Sun", "username": "declansun", "alt": "Curved concrete canopy over a narrow passage between slate walls and bamboo" },
+    { "key": "hollow-path", "image": "1730170788248-c64b24c1bbb1", "page": "peAZEYBZX8M", "author": "Declan Sun", "username": "declansun", "alt": "Paved path running along a cantilevered concrete wing into a bamboo grove" },
+    { "key": "hollow-pond", "image": "1730170788240-a3f665438720", "page": "cZVpLNvo4Rc", "author": "Declan Sun", "username": "declansun", "alt": "Concrete walkway beneath a deep overhang beside a still pond" },
+    { "key": "hollow-lattice", "image": "1730170787435-1d2a4a27e3c6", "page": "WEyR1wtmExU", "author": "Declan Sun", "username": "declansun", "alt": "Concrete lattice wall framing views of bamboo beside a slate-clad volume" },
+    { "key": "hollow-frame", "image": "1730170787456-1deb1ed7503f", "page": "6jQwhMNbvXY", "author": "Declan Sun", "username": "declansun", "alt": "Deep concrete portal opening onto bamboo beside a small square window" },
+
+    { "key": "studio-light", "image": "1787499684271-5197624d22fc", "page": "eoARiY1oZ1E", "author": "Maximilian Bungart", "username": "hypernature", "alt": "Sunlight casting barred shadows across a textured concrete window reveal" },
+    { "key": "studio-corridor", "image": "1774516534143-8e6406a2df45", "page": "rJOwUj1xRz0", "author": "Neon Wang", "username": "neonwangphotography", "alt": "Concrete corridor with a raking triangular opening onto a pool" },
+    { "key": "studio-vault", "image": "1788014040559-dcf2e3f7e22b", "page": "APDB_OROx6k", "author": "alina ozerova", "username": "neutralin", "alt": "Curved concrete vault with a grid of rectangular rooflights" }
+  ]
+}

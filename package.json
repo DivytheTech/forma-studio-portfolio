@@ -1,0 +1,40 @@
+{
+    "name": "forma-studio",
+    "version": "0.1.0",
+    "private": true,
+    "description": "Concept website for FORMA Studio, a fictional architecture and interior design practice. A portfolio project by DivytheTech.",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "eslint .",
+        "typecheck": "next typegen && tsc --noEmit",
+        "test": "playwright test",
+        "photos": "node scripts/fetch-photos.mjs",
+        "icons": "node scripts/make-icons.mjs",
+        "screenshots": "node scripts/capture-screenshots.mjs",
+        "previews": "node scripts/make-previews.mjs"
+    },
+    "engines": {
+        "node": ">=20.9.0"
+    },
+    "dependencies": {
+        "lucide-react": "^1.94.0",
+        "motion": "^15.0.3",
+        "next": "16.5.3",
+        "react": "19.3.1",
+        "react-dom": "19.3.1",
+        "sharp": "^0.35.6"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.66.1",
+        "@tailwindcss/turbopack": "4.3.3",
+        "@types/node": "^20",
+        "@types/react": "^19",
+        "@types/react-dom": "^19",
+        "eslint": "^10",
+        "eslint-config-next": "16.5.3",
+        "tailwindcss": "4.3.3",
+        "typescript": "^5"
+    }
+}
